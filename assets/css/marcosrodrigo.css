@@ -10916,10 +10916,19 @@ pre .code {
   color: inherit;
 }
 .header .header-content .header-mono {
-  letter-spacing: 5px;
-  font-weight: 500;
+  font-family: "Source Sans Pro", sans-serif;
+  letter-spacing: 2.5px;
+  font-weight: 600;
   font-size: calc(12px + 7 * (100vw - 300px) / 1300);
   margin-bottom: 14px;
+}
+.header .header-content .header-mono a {
+  color: inherit;
+  text-decoration: none;
+}
+.header .header-content .header-mono a:hover, .header .header-content .header-mono a:focus {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .header .header-content .header-focus {
   font-weight: 500;
@@ -10947,7 +10956,7 @@ pre .code {
     padding: 20px;
   }
   .header .header-content .header-mono {
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
   }
 }
 .header-title {
